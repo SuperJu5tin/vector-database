@@ -41,6 +41,10 @@ public:
     std::vector<double> getEmbedding() const;
     std::optional<int> getId() const;
 };
+struct SearchResult {
+    int id;
+    int CSScore;
+};
 
 class Embeddings {
 private:
@@ -65,10 +69,6 @@ public:
     float cosineSimilarityCalc(Embedding A, Embedding B);
     std::vector<std::vector<double>> getEmbeddings() const;
     std::vector<Embedding> getEmbeddingObjects() const;
-    std::vector<SearchResult> compareTextToVDB(std::string input);
+    std::vector<SearchResult> compareTextToVDB(const std::string& input);
 };
 
-struct SearchResult {
-    int id;
-    int CSScore;
-};
