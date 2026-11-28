@@ -257,7 +257,7 @@ float Embeddings::cosineSimilarityCalc(Embedding A, Embedding B) {
         dotProduct / (std::sqrt(magnitudeA) * std::sqrt(magnitudeB)));
 }
 
-std::vector<SearchResult> Embeddings::compareTextToVDB(std::string input) {
+std::vector<SearchResult> Embeddings::compareTextToVDB(const std::string& input) {
     std::vector<SearchResult> results;
 
     // get embedding to compare
