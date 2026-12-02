@@ -11,13 +11,19 @@
 
 #include <exception>
 #include <iostream>
+#include <string>
 
 int main() {
     try {
         const Embeddings bookEmbeddings(
             "Frankenstein", "documents/frankenstein.txt");
-        FileOutput().writeEmbeddings(
-            bookEmbeddings, "output/frankenstein_embeddings.txt");
+        // FileOutput().writeEmbeddings(
+        //     bookEmbeddings, "output/frankenstein_embeddings.txt");
+        std::string input = "Name"
+        for (embeddingRank; bookEmbeddings.compareTextToVDB(input)) {
+            
+        }
+        cout << bookEmbeddings.compareTextToVDB("Name")
     } catch (const std::exception& error) {
         std::cerr << "Unable to process Frankenstein chunks and embeddings: "
                   << error.what() << '\n';
